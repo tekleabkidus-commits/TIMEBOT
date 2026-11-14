@@ -1,7 +1,7 @@
 # TimeBot — Standing Rules (read before any change)
 
 TimeBot is the Time Bot Telegram Bot Management System — a production marketing system for
-100,000+ Telegram users. Source of truth: `docs/TimeBot-SPEC.md` (Spec v2, authoritative).
+100,000+ Telegram users. Source of truth: `docs/TIMEBOT-SPEC.md` (Spec v2, authoritative).
 Do **not** re-open settled decisions or re-audit the architecture; raise only genuine blockers.
 
 Internal name **TimeBot**; every user-facing string is branded **Time Bot** (your-timebot-site.example).
