@@ -1,5 +1,7 @@
 # Verification — 6 October 2026
 
+> Historical record of the October release.
+
 The upgrade was verified on an isolated local installation, not against the live bot or production database.
 
 | Check | Result |
@@ -24,6 +26,8 @@ The suite covers role permissions, bilingual content, schema constraints, durabl
 ## Preview
 
 Historical image previews are not bundled. Validate the live, separately branded backoffice on desktop and mobile after deployment.
+
+See [PANEL.md](PANEL.md) for the current panel.
 
 ## Deployment limits
 
